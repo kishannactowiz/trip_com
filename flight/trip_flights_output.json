@@ -1,0 +1,1992 @@
+ [
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "06:55",
+                "arrival": "09:20",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:25:00",
+                "airline": "Akasa Air",
+                "cl": "ECONOMY",
+                "flight_no": "QP1833"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10697.0,
+        "tax_price": 2513.0,
+        "final_price": 13210.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "16:15",
+                "arrival": "18:20",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:05:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "AI9780"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10110.0,
+        "tax_price": 3386.0,
+        "final_price": 13496.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "18:40",
+                "arrival": "21:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:25:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "AI9598"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10155.0,
+        "tax_price": 3413.0,
+        "final_price": 13568.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "12:00",
+                "arrival": "14:15",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6676"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10479.0,
+        "tax_price": 3113.0,
+        "final_price": 13592.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "13:00",
+                "arrival": "15:10",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:10:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E324"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10479.0,
+        "tax_price": 3113.0,
+        "final_price": 13592.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "15:30",
+                "arrival": "17:45",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E864"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10479.0,
+        "tax_price": 3113.0,
+        "final_price": 13592.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "14:00",
+                "arrival": "16:25",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6022"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10490.0,
+        "tax_price": 3113.0,
+        "final_price": 13603.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "14:45",
+                "arrival": "17:00",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6318"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10490.0,
+        "tax_price": 3113.0,
+        "final_price": 13603.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "11:00",
+                "arrival": "13:15",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6047"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10530.0,
+        "tax_price": 3113.0,
+        "final_price": 13643.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "05:00",
+                "arrival": "07:15",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E449"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "06:05",
+                "arrival": "08:20",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6218"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "07:15",
+                "arrival": "09:30",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6814"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "08:00",
+                "arrival": "10:20",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E320"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "09:30",
+                "arrival": "11:55",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6107"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "10:15",
+                "arrival": "12:35",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6328"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "16:15",
+                "arrival": "18:35",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E327"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "22:45",
+                "arrival": "01:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6114"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "23:30",
+                "arrival": "01:45",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E322"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10541.0,
+        "tax_price": 3113.0,
+        "final_price": 13654.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "10:00",
+                "arrival": "12:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:05:00",
+                "airline": "Akasa Air",
+                "cl": "ECONOMY",
+                "flight_no": "QP1110"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11152.0,
+        "tax_price": 2538.0,
+        "final_price": 13690.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "16:00",
+                "arrival": "18:10",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:10:00",
+                "airline": "Akasa Air",
+                "cl": "ECONOMY",
+                "flight_no": "QP1128"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11152.0,
+        "tax_price": 2538.0,
+        "final_price": 13690.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "17:30",
+                "arrival": "19:45",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:15:00",
+                "airline": "Akasa Air",
+                "cl": "ECONOMY",
+                "flight_no": "QP1820"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11152.0,
+        "tax_price": 2538.0,
+        "final_price": 13690.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "19:55",
+                "arrival": "22:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:10:00",
+                "airline": "Akasa Air",
+                "cl": "ECONOMY",
+                "flight_no": "QP1826"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11152.0,
+        "tax_price": 2538.0,
+        "final_price": 13690.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "23:25",
+                "arrival": "01:50",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "AI9484"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10584.0,
+        "tax_price": 3203.0,
+        "final_price": 13787.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "23:25",
+                "arrival": "01:50",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "IX1235"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10645.0,
+        "tax_price": 3147.0,
+        "final_price": 13792.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "21:00",
+                "arrival": "23:10",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:10:00",
+                "airline": "SpiceJet",
+                "cl": "ECONOMY",
+                "flight_no": "SG800"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10646.0,
+        "tax_price": 3177.0,
+        "final_price": 13823.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "05:30",
+                "arrival": "07:55",
+                "departure_terminal": "Terminal - T2",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI1745"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "06:30",
+                "arrival": "08:50",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2975"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "07:00",
+                "arrival": "09:25",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2429"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "07:30",
+                "arrival": "09:55",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2943"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "10:30",
+                "arrival": "12:50",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2425"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "11:00",
+                "arrival": "13:25",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2945"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "12:00",
+                "arrival": "14:25",
+                "departure_terminal": "Terminal - T2",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI1785"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "13:30",
+                "arrival": "15:50",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2951"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "15:30",
+                "arrival": "17:55",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2933"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "16:00",
+                "arrival": "18:25",
+                "departure_terminal": "Terminal - T2",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI1777"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "23:00",
+                "arrival": "01:25",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2439"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10679.0,
+        "tax_price": 3177.0,
+        "final_price": 13856.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "19:00",
+                "arrival": "21:10",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:10:00",
+                "airline": "SpiceJet",
+                "cl": "ECONOMY",
+                "flight_no": "SG802"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12129.0,
+        "tax_price": 1745.0,
+        "final_price": 13874.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "12:05",
+                "arrival": "14:20",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:15:00",
+                "airline": "Akasa Air",
+                "cl": "ECONOMY",
+                "flight_no": "QP1836"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11392.0,
+        "tax_price": 2550.0,
+        "final_price": 13942.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "07:05",
+                "arrival": "09:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:00:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6470"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10665.0,
+        "tax_price": 3351.0,
+        "final_price": 14016.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "15:05",
+                "arrival": "17:15",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:10:00",
+                "airline": "SpiceJet",
+                "cl": "ECONOMY",
+                "flight_no": "SG476"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10826.0,
+        "tax_price": 3215.0,
+        "final_price": 14041.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "09:00",
+                "arrival": "11:15",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2963"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10933.0,
+        "tax_price": 3175.0,
+        "final_price": 14108.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "09:30",
+                "arrival": "12:00",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:30:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2927"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10933.0,
+        "tax_price": 3175.0,
+        "final_price": 14108.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "14:10",
+                "arrival": "16:20",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:10:00",
+                "airline": "Akasa Air",
+                "cl": "ECONOMY",
+                "flight_no": "QP2074"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12270.0,
+        "tax_price": 2005.0,
+        "final_price": 14275.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "21:45",
+                "arrival": "00:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E395"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11158.0,
+        "tax_price": 3141.0,
+        "final_price": 14299.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "08:45",
+                "arrival": "11:00",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E675"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11170.0,
+        "tax_price": 3141.0,
+        "final_price": 14311.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "18:00",
+                "arrival": "20:15",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E329"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11170.0,
+        "tax_price": 3141.0,
+        "final_price": 14311.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "17:00",
+                "arrival": "19:25",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI441"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12274.0,
+        "tax_price": 2252.0,
+        "final_price": 14526.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "20:00",
+                "arrival": "22:25",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2805"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12274.0,
+        "tax_price": 2252.0,
+        "final_price": 14526.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "20:30",
+                "arrival": "23:00",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:30:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2957"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12274.0,
+        "tax_price": 2252.0,
+        "final_price": 14526.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "21:00",
+                "arrival": "23:20",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2981"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11356.0,
+        "tax_price": 3189.0,
+        "final_price": 14545.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "20:00",
+                "arrival": "22:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:05:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E955"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11274.0,
+        "tax_price": 3379.0,
+        "final_price": 14653.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "21:30",
+                "arrival": "23:55",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2433"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11456.0,
+        "tax_price": 3216.0,
+        "final_price": 14672.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "20:00",
+                "arrival": "22:10",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:10:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E303"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11530.0,
+        "tax_price": 3161.0,
+        "final_price": 14691.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "18:40",
+                "arrival": "21:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:25:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "IX1080"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11395.0,
+        "tax_price": 3329.0,
+        "final_price": 14724.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "18:00",
+                "arrival": "20:25",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2955"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11532.0,
+        "tax_price": 3203.0,
+        "final_price": 14735.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "17:00",
+                "arrival": "19:15",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6706"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11761.0,
+        "tax_price": 3169.0,
+        "final_price": 14930.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "19:00",
+                "arrival": "21:25",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E354"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11761.0,
+        "tax_price": 3169.0,
+        "final_price": 14930.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "20:45",
+                "arrival": "23:00",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E853"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11761.0,
+        "tax_price": 3169.0,
+        "final_price": 14930.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "16:15",
+                "arrival": "18:20",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:05:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "IX1038"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 11594.0,
+        "tax_price": 3348.0,
+        "final_price": 14942.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "17:50",
+                "arrival": "20:10",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "IX1056"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12099.0,
+        "tax_price": 3217.0,
+        "final_price": 15316.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "17:50",
+                "arrival": "20:10",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "AI9486"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12122.0,
+        "tax_price": 3253.0,
+        "final_price": 15375.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "08:40",
+                "arrival": "11:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:25:00",
+                "airline": "Akasa Air",
+                "cl": "ECONOMY",
+                "flight_no": "QP1119"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 13033.0,
+        "tax_price": 2622.0,
+        "final_price": 15655.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "19:00",
+                "arrival": "21:25",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2977"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12861.0,
+        "tax_price": 3273.0,
+        "final_price": 16134.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "19:30",
+                "arrival": "21:55",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "Air India",
+                "cl": "ECONOMY",
+                "flight_no": "AI2985"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12861.0,
+        "tax_price": 3273.0,
+        "final_price": 16134.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Ahmedabad",
+                "date": "10-07-2026",
+                "departure": "00:15",
+                "arrival": "01:50",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:35:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6261"
+            },
+            {
+                "source": "Ahmedabad",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "04:00",
+                "arrival": "05:30",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:30:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6285"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9225.0,
+        "tax_price": 3133.0,
+        "final_price": 12358.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Jodhpur",
+                "date": "10-07-2026",
+                "departure": "09:45",
+                "arrival": "10:55",
+                "departure_terminal": "Terminal - T2",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "1:10:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E2298"
+            },
+            {
+                "source": "Jodhpur",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "14:20",
+                "arrival": "16:15",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:55:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6259"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9915.0,
+        "tax_price": 3211.0,
+        "final_price": 13126.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Rajkot",
+                "date": "10-07-2026",
+                "departure": "05:40",
+                "arrival": "07:25",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "1:45:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6171"
+            },
+            {
+                "source": "Rajkot",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "09:15",
+                "arrival": "10:35",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:20:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E233"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9925.0,
+        "tax_price": 3211.0,
+        "final_price": 13136.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Ahmedabad",
+                "date": "10-07-2026",
+                "departure": "21:50",
+                "arrival": "23:25",
+                "departure_terminal": "Terminal - T2",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:35:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E2013"
+            },
+            {
+                "source": "Ahmedabad",
+                "destination": "Mumbai",
+                "date": "11-07-2026",
+                "departure": "01:15",
+                "arrival": "02:55",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:40:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6205"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9925.0,
+        "tax_price": 3211.0,
+        "final_price": 13136.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Rajkot",
+                "date": "10-07-2026",
+                "departure": "15:35",
+                "arrival": "17:15",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "1:40:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6983"
+            },
+            {
+                "source": "Rajkot",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "19:35",
+                "arrival": "20:50",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E2104"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9925.0,
+        "tax_price": 3211.0,
+        "final_price": 13136.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Bhopal",
+                "date": "10-07-2026",
+                "departure": "05:00",
+                "arrival": "06:30",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "1:30:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6569"
+            },
+            {
+                "source": "Bhopal",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "09:30",
+                "arrival": "11:10",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:40:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5187"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9917.0,
+        "tax_price": 3351.0,
+        "final_price": 13268.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Indore",
+                "date": "10-07-2026",
+                "departure": "19:40",
+                "arrival": "21:10",
+                "departure_terminal": "Terminal - T2",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "1:30:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E2169"
+            },
+            {
+                "source": "Indore",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "22:20",
+                "arrival": "23:45",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:25:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6598"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9928.0,
+        "tax_price": 3351.0,
+        "final_price": 13279.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Nagpur",
+                "date": "10-07-2026",
+                "departure": "09:00",
+                "arrival": "10:45",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "1:45:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6443"
+            },
+            {
+                "source": "Nagpur",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "12:10",
+                "arrival": "13:45",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:35:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5344"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9928.0,
+        "tax_price": 3351.0,
+        "final_price": 13279.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Raipur",
+                "date": "10-07-2026",
+                "departure": "05:55",
+                "arrival": "07:55",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:00:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6459"
+            },
+            {
+                "source": "Raipur",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "09:30",
+                "arrival": "11:35",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:05:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E594"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9928.0,
+        "tax_price": 3351.0,
+        "final_price": 13279.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Dehra Dun",
+                "date": "10-07-2026",
+                "departure": "09:00",
+                "arrival": "09:50",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "0:50:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5298"
+            },
+            {
+                "source": "Dehra Dun",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "11:35",
+                "arrival": "13:50",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5021"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9929.0,
+        "tax_price": 3421.0,
+        "final_price": 13350.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Lucknow",
+                "date": "10-07-2026",
+                "departure": "21:25",
+                "arrival": "22:40",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T3",
+                "durationtime": "1:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6479"
+            },
+            {
+                "source": "Lucknow",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "23:50",
+                "arrival": "02:15",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:25:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E2058"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9929.0,
+        "tax_price": 3421.0,
+        "final_price": 13350.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Chandigarh",
+                "date": "10-07-2026",
+                "departure": "08:15",
+                "arrival": "09:10",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "0:55:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6050"
+            },
+            {
+                "source": "Chandigarh",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "11:10",
+                "arrival": "13:30",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "2:20:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6382"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9929.0,
+        "tax_price": 3421.0,
+        "final_price": 13350.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Ahmedabad",
+                "date": "10-07-2026",
+                "departure": "19:30",
+                "arrival": "21:05",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:35:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E931"
+            },
+            {
+                "source": "Ahmedabad",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "23:15",
+                "arrival": "00:30",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6351"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10204.0,
+        "tax_price": 3189.0,
+        "final_price": 13393.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Hyderabad",
+                "date": "10-07-2026",
+                "departure": "23:15",
+                "arrival": "01:30",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:15:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E882"
+            },
+            {
+                "source": "Hyderabad",
+                "destination": "Mumbai",
+                "date": "11-07-2026",
+                "departure": "03:00",
+                "arrival": "04:30",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:30:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5143"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9925.0,
+        "tax_price": 3497.0,
+        "final_price": 13422.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Hyderabad",
+                "date": "10-07-2026",
+                "departure": "09:55",
+                "arrival": "12:20",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:25:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E6293"
+            },
+            {
+                "source": "Hyderabad",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "14:15",
+                "arrival": "15:55",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:40:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5099"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 9925.0,
+        "tax_price": 3497.0,
+        "final_price": 13422.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Chandigarh",
+                "date": "10-07-2026",
+                "departure": "14:10",
+                "arrival": "15:00",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "0:50:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5038"
+            },
+            {
+                "source": "Chandigarh",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "17:10",
+                "arrival": "19:35",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "2:25:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5234"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10452.0,
+        "tax_price": 3449.0,
+        "final_price": 13901.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Ahmedabad",
+                "date": "10-07-2026",
+                "departure": "17:05",
+                "arrival": "18:35",
+                "departure_terminal": "Terminal - T3",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:30:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E5073"
+            },
+            {
+                "source": "Ahmedabad",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "21:25",
+                "arrival": "23:00",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:35:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E868"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 10976.0,
+        "tax_price": 3262.0,
+        "final_price": 14238.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Ahmedabad",
+                "date": "10-07-2026",
+                "departure": "14:50",
+                "arrival": "16:20",
+                "departure_terminal": "Terminal - T2",
+                "arrival_terminal": "Terminal - T1",
+                "durationtime": "1:30:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E2341"
+            },
+            {
+                "source": "Ahmedabad",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "19:10",
+                "arrival": "20:40",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "1:30:00",
+                "airline": "IndiGo",
+                "cl": "ECONOMY",
+                "flight_no": "6E7018"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 12069.0,
+        "tax_price": 3539.0,
+        "final_price": 15608.0
+    },
+    {
+        "data": [
+            {
+                "source": "New Delhi",
+                "destination": "Goa",
+                "date": "10-07-2026",
+                "departure": "05:00",
+                "arrival": "07:30",
+                "departure_terminal": "Terminal - T1",
+                "arrival_terminal": "no terminal data found",
+                "durationtime": "2:30:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "IX1108"
+            },
+            {
+                "source": "Goa",
+                "destination": "Mumbai",
+                "date": "10-07-2026",
+                "departure": "14:15",
+                "arrival": "15:40",
+                "departure_terminal": "no terminal data found",
+                "arrival_terminal": "Terminal - T2",
+                "durationtime": "1:25:00",
+                "airline": "Air India Express",
+                "cl": "ECONOMY",
+                "flight_no": "IX1214"
+            }
+        ],
+        "price_currency": "INR",
+        "base_price": 14421.0,
+        "tax_price": 3441.0,
+        "final_price": 17862.0
+    }
+]
